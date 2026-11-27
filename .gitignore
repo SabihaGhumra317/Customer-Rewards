@@ -1,0 +1,5 @@
+/config/local.php
+/.env
+/setup/installed.lock
+*.log
+.DS_Store
